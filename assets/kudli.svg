@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 10 208 208" role="img" aria-labelledby="title">
+  <title id="title">Kudli</title>
+  <defs><clipPath id="tile"><path d="M63 12H171C201 12 222 33 222 64V165C222 196 203 216 172 216H63C32 216 14 196 14 164V61C14 31 33 12 63 12Z"/></clipPath><clipPath id="dog-mouth"><path d="M100 172C110 178 127 186 139 188C134 201 127 213 114 218L97 219C88 208 88 186 100 172Z"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect x="14" y="10" width="208" height="208" fill="#36448B"/>
+    <g id="dog">
+      <path fill="#FED07F" d="M8 121C28 92 64 79 82 85C106 89 128 106 140 121C146 129 151 136 153 139C179 139 192 147 202 159C216 177 215 204 199 219H14Z"/>
+      <path fill="#2C231F" d="M11 177C36 178 47 147 53 130C56 121 59 114 61 109C57 126 55 146 51 164C48 179 38 193 21 203L11 197Z"/>
+      <ellipse fill="#FFF6E7" cx="82.5" cy="143" rx="18.5" ry="24.5" transform="rotate(-24 82.5 143)"/>
+      <ellipse fill="#FFF6E7" cx="123" cy="133.5" rx="16" ry="22" transform="rotate(-24 123 133.5)"/>
+      <ellipse fill="#2C231F" cx="91" cy="135.5" rx="8.3" ry="16" transform="rotate(-24 91 135.5)"/>
+      <ellipse fill="#2C231F" cx="128" cy="125.5" rx="7.3" ry="13.5" transform="rotate(-24 128 125.5)"/>
+      <path fill="#2C231F" d="M132 160C134 151 151 148 163 151C172 153 176 156 174 163C171 175 161 182 151 180C142 178 132 171 132 160Z"/>
+      <path fill="#2C231F" d="M100 172C110 178 127 186 139 188C134 201 127 213 114 218L97 219C88 208 88 186 100 172Z"/>
+      <g clip-path="url(#dog-mouth)"><path fill="#C57B80" d="M89 196C105 191 121 200 127 212L118 222H93Z"/></g>
+    </g>
+    <g id="cat">
+      <path fill="#BD7141" d="M99 71C108 49 130 20 145 6L152 8L163 41L183 49C195 43 211 37 223 34L226 41C218 72 211 111 185 128C190 133 188 140 181 142C176 145 171 141 167 141C159 142 154 139 151 134C149 130 150 126 148 123C141 114 130 106 112 96C106 99 100 98 96 95C90 98 82 95 79 90C73 83 81 74 87 72C92 70 96 70 99 71Z"/>
+      <ellipse fill="#FFF6E7" cx="138.5" cy="61" rx="15.5" ry="18.5" transform="rotate(25 138.5 61)"/>
+      <ellipse fill="#FFF6E7" cx="179" cy="78" rx="15.5" ry="18" transform="rotate(30 179 78)"/>
+      <ellipse fill="#2C231F" cx="131.5" cy="68" rx="7.6" ry="9.5" transform="rotate(31 131.5 68)"/>
+      <ellipse fill="#2C231F" cx="170.5" cy="83" rx="7.4" ry="9.5" transform="rotate(31 170.5 83)"/>
+      <path fill="#2C231F" d="M138 83C144 86 152 88 160 91C157 98 149 105 143 105C137 104 134 96 138 83Z"/>
+      <path fill="#2C231F" d="M147 77C149 75 156 77 158 80C160 82 156 85 152 85C149 85 146 81 147 77Z"/>
+      <path d="M81 91C85 96 92 95 93 86M95 95C101 99 105 96 107 88M106 95C110 98 114 94 116 89M151 123C153 128 154 130 152 134M164 131C160 137 163 141 168 141M176 133C173 140 176 144 182 141" fill="none" stroke="#2C231F" stroke-width="2.1" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

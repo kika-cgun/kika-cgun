@@ -13,20 +13,20 @@
   </p>
 </div>
 
-## About Me
+## 🧑‍💻 About Me
 
 I'm a Java developer and final-year Computer Science student at Gdynia Maritime University, specializing in Web and Mobile Applications. I write backends in **Java** and **Spring Boot**, build the interfaces in **React**, and ship the whole thing to a server.
 
-- **Now:** building [Kudli](https://kudli.pl/), an app for animal shelters, which is also my engineering thesis.
-- **Next:** getting back to **Python** to learn **PyTorch** and large language models, and exploring **cybersecurity**.
+- 🔭 **Now:** building [Kudli](https://kudli.pl/), an app for animal shelters, which is also my engineering thesis.
+- 🌱 **Next:** getting back to **Python** to learn **PyTorch** and large language models, and exploring **cybersecurity**.
 
-## Experience
+## 💼 Experience
 
 **Java Developer Intern, Sii Poland** (July to September 2026)<br/>Backend modules for an internal competency management platform, built with Java 25, Spring Boot and Spring Modulith. I implemented sign-in with Keycloak and restructured the test suites with Testcontainers.
 
 **Software Engineer, GastroPro** (December 2025 to July 2026)<br/>Spring Boot API, real-time updates and React interfaces for a commercial SaaS, built in a team of two, then deployed and run on a Linux VPS.
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 **Backend**
 
@@ -46,18 +46,18 @@ I'm a Java developer and final-year Computer Science student at Gdynia Maritime 
 
 **Also:** Spring Security, Spring Modulith, Keycloak, Flyway, JUnit 5, Testcontainers, React Native, Expo, Portainer, Backblaze B2
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>Kudli</h3>
+      <h3><img src="assets/kudli.svg" height="28" align="absmiddle" alt="" /> Kudli</h3>
       <p>An app for animal shelters, designed and built solo. Staff plan feeding, cleaning and walks, then check tasks off on a phone by scanning the QR code on an enclosure. One Expo codebase covers both phone and browser. Pre-launch, with an open waitlist.</p>
       <p><img src="https://skillicons.dev/icons?i=java,spring,postgres,react,ts,astro" height="32" alt="Java, Spring Boot, PostgreSQL, React Native, TypeScript, Astro" /></p>
       <p><a href="https://piotrcapecki.pl/en/projects/kudli">Case study</a> • <a href="https://kudli.pl/">Website</a></p>
     </td>
     <td valign="top" width="50%">
-      <h3>GastroPro</h3>
+      <h3><img src="assets/gastropro.svg" height="28" align="absmiddle" alt="" /> GastroPro</h3>
       <p>Commercial SaaS for food service at events: inventory, employee shifts, live notifications and sales statistics. Includes role-based access, geofenced clock-in and separate panels for admins, managers and employees.</p>
       <p><img src="https://skillicons.dev/icons?i=java,spring,postgres,redis,rabbitmq,react" height="32" alt="Java, Spring Boot, PostgreSQL, Redis, RabbitMQ, React" /></p>
       <p><a href="https://piotrcapecki.pl/en/projects/gastropro">Case study</a></p>
@@ -81,6 +81,6 @@ I'm a Java developer and final-year Computer Science student at Gdynia Maritime 
 
 More: [Trzecia Połowa](https://piotrcapecki.pl/en/projects/trzecia-polowa) (commercial restaurant website), [DreamHome](https://github.com/kika-cgun/DreamHome) (real estate platform) and [all projects](https://piotrcapecki.pl/en/projects).
 
-## Get in Touch
+## 📫 Get in Touch
 
 I'm open to work, on site in the Tricity area (Gdynia, Gdańsk, Sopot) or fully remote. The best way to reach me is [kontakt@piotrcapecki.pl](mailto:kontakt@piotrcapecki.pl).
